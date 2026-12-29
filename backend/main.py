@@ -2,7 +2,7 @@
 API that predicts if an image shows a cat or a dog.
 
 Example:
-    MODEL_PATH="model/model.pt" uvicorn main:app --reload
+    MODEL_PATH="model/model.pt" fastapi dev main.py
 """
 import os
 from contextlib import asynccontextmanager

@@ -14,7 +14,7 @@ The server doesn't start if one of the three files is missing.
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-uvicorn main:app --reload
+fastapi dev main.py
 ```
 
 The interactive documentation is at http://localhost:8000/docs.
