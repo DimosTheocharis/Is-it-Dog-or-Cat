@@ -12,4 +12,4 @@ ENV PORT=8080
 
 # "sh -c" runs the command in a shell. This is needed to replace $PORT with its value
 # "exec" replaces the shell with uvicorn, so uvicorn receives Cloud Run's stop signal directly and can shut down cleanly.
-CMD ["sh", "-c", "exec fastapi run main.py --port $PORT"]
+CMD ["sh", "-c", "exec fastapi run main.py --host 0.0.0.0 --port $PORT"]
