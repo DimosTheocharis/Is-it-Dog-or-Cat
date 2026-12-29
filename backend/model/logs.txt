@@ -1,0 +1,111 @@
+
+Device = cuda
+Architecture = big_cnn_bn_dropout
+
+Images: train = 22498, validation = 1250, test = 1250
+
+Epoch 1/50 | train accuracy = 0.706 | validation accuracy = 0.733 | lr = 0.00050
+
+Epoch 2/50 | train accuracy = 0.809 | validation accuracy = 0.834 | lr = 0.00082
+
+Epoch 3/50 | train accuracy = 0.854 | validation accuracy = 0.686 | lr = 0.00132
+
+Epoch 4/50 | train accuracy = 0.893 | validation accuracy = 0.902 | lr = 0.00199
+
+Epoch 5/50 | train accuracy = 0.907 | validation accuracy = 0.827 | lr = 0.00280
+
+Epoch 6/50 | train accuracy = 0.920 | validation accuracy = 0.914 | lr = 0.00372
+
+Epoch 7/50 | train accuracy = 0.927 | validation accuracy = 0.924 | lr = 0.00470
+
+Epoch 8/50 | train accuracy = 0.926 | validation accuracy = 0.926 | lr = 0.00570
+
+Epoch 9/50 | train accuracy = 0.932 | validation accuracy = 0.930 | lr = 0.00669
+
+Epoch 10/50 | train accuracy = 0.939 | validation accuracy = 0.890 | lr = 0.00760
+
+Epoch 11/50 | train accuracy = 0.941 | validation accuracy = 0.890 | lr = 0.00841
+
+Epoch 12/50 | train accuracy = 0.947 | validation accuracy = 0.938 | lr = 0.00909
+
+Epoch 13/50 | train accuracy = 0.946 | validation accuracy = 0.807 | lr = 0.00959
+
+Epoch 14/50 | train accuracy = 0.951 | validation accuracy = 0.945 | lr = 0.00990
+
+Epoch 15/50 | train accuracy = 0.958 | validation accuracy = 0.940 | lr = 0.01000
+
+Epoch 16/50 | train accuracy = 0.958 | validation accuracy = 0.918 | lr = 0.00998
+
+Epoch 17/50 | train accuracy = 0.958 | validation accuracy = 0.956 | lr = 0.00992
+
+Epoch 18/50 | train accuracy = 0.962 | validation accuracy = 0.952 | lr = 0.00982
+
+Epoch 19/50 | train accuracy = 0.951 | validation accuracy = 0.955 | lr = 0.00968
+
+Epoch 20/50 | train accuracy = 0.960 | validation accuracy = 0.957 | lr = 0.00950
+
+Epoch 21/50 | train accuracy = 0.965 | validation accuracy = 0.947 | lr = 0.00929
+
+Epoch 22/50 | train accuracy = 0.968 | validation accuracy = 0.947 | lr = 0.00904
+
+Epoch 23/50 | train accuracy = 0.970 | validation accuracy = 0.955 | lr = 0.00876
+
+Epoch 24/50 | train accuracy = 0.974 | validation accuracy = 0.958 | lr = 0.00845
+
+Epoch 25/50 | train accuracy = 0.974 | validation accuracy = 0.956 | lr = 0.00812
+
+Epoch 26/50 | train accuracy = 0.973 | validation accuracy = 0.966 | lr = 0.00775
+
+Epoch 27/50 | train accuracy = 0.976 | validation accuracy = 0.965 | lr = 0.00737
+
+Epoch 28/50 | train accuracy = 0.975 | validation accuracy = 0.967 | lr = 0.00696
+
+Epoch 29/50 | train accuracy = 0.979 | validation accuracy = 0.961 | lr = 0.00654
+
+Epoch 30/50 | train accuracy = 0.980 | validation accuracy = 0.970 | lr = 0.00611
+
+Epoch 31/50 | train accuracy = 0.981 | validation accuracy = 0.972 | lr = 0.00567
+
+Epoch 32/50 | train accuracy = 0.983 | validation accuracy = 0.950 | lr = 0.00522
+
+Epoch 33/50 | train accuracy = 0.983 | validation accuracy = 0.970 | lr = 0.00477
+
+Epoch 34/50 | train accuracy = 0.986 | validation accuracy = 0.962 | lr = 0.00433
+
+Epoch 35/50 | train accuracy = 0.988 | validation accuracy = 0.969 | lr = 0.00388
+
+Epoch 36/50 | train accuracy = 0.989 | validation accuracy = 0.970 | lr = 0.00345
+
+Epoch 37/50 | train accuracy = 0.992 | validation accuracy = 0.971 | lr = 0.00303
+
+Epoch 38/50 | train accuracy = 0.991 | validation accuracy = 0.974 | lr = 0.00263
+
+Epoch 39/50 | train accuracy = 0.992 | validation accuracy = 0.970 | lr = 0.00224
+
+Epoch 40/50 | train accuracy = 0.994 | validation accuracy = 0.975 | lr = 0.00188
+
+Epoch 41/50 | train accuracy = 0.996 | validation accuracy = 0.973 | lr = 0.00154
+
+Epoch 42/50 | train accuracy = 0.996 | validation accuracy = 0.976 | lr = 0.00123
+
+Epoch 43/50 | train accuracy = 0.997 | validation accuracy = 0.978 | lr = 0.00095
+
+Epoch 44/50 | train accuracy = 0.998 | validation accuracy = 0.974 | lr = 0.00071
+
+Epoch 45/50 | train accuracy = 0.998 | validation accuracy = 0.979 | lr = 0.00049
+
+Epoch 46/50 | train accuracy = 0.998 | validation accuracy = 0.977 | lr = 0.00032
+
+Epoch 47/50 | train accuracy = 0.998 | validation accuracy = 0.975 | lr = 0.00018
+
+Epoch 48/50 | train accuracy = 0.999 | validation accuracy = 0.978 | lr = 0.00008
+
+Epoch 49/50 | train accuracy = 0.999 | validation accuracy = 0.976 | lr = 0.00002
+
+Epoch 50/50 | train accuracy = 0.999 | validation accuracy = 0.979 | lr = 0.00000
+
+Total training time: 13.3 min
+
+Test accuracy = 0.979
+
+Saved weights to experiments/2026-12-29_15_05_52 bigcnn_bn_50e_augment_wd_scheduler_dropout/model.pt
