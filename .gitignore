@@ -1,1 +1,3 @@
 *.pyc
+backend/model/dinov2_small.pt
+*.ipynb

@@ -1,8 +1,8 @@
 """
 Load the trained model and use it to predict a single image.
 
-The files config.yaml and normalization.yaml must be in the same folder as the model.
-All three are created by train.py, in the experiment folder.
+The file normalization.yaml must be in the same folder as the model.
+Both are created by train.py, in the experiment folder.
 """
 from pathlib import Path
 
@@ -12,17 +12,7 @@ import yaml
 from PIL import Image, ImageOps
 
 from architectures.big_cnn_bn_dropout import big_cnn_bn_dropout_model
-from architectures.cnn import cnn_model
-from architectures.cnn_bn import cnn_bn_model
-from architectures.cnn_bn_dropout import cnn_bn_dropout_model
 
-# These must be the same as in the training project
-ARCHITECTURES = {
-    "cnn": cnn_model,
-    "cnn_bn": cnn_bn_model,
-    "cnn_bn_dropout": cnn_bn_dropout_model,
-    "big_cnn_bn_dropout": big_cnn_bn_dropout_model,
-}
 CLASSES = ["Cat", "Dog"]   # the position of each class is its label
 IMAGE_SIZE = 128
 
@@ -30,14 +20,11 @@ IMAGE_SIZE = 128
 def load_model(model_path):
     """Return the trained model and the mean and std of its training images."""
     folder = Path(model_path).parent
-    for path in [Path(model_path), folder / "config.yaml", folder / "normalization.yaml"]:
+    for path in [Path(model_path), folder / "normalization.yaml"]:
         if not path.is_file():
             raise FileNotFoundError(f"{path} is missing. Copy it from the experiment folder, or set MODEL_PATH")
 
-    with open(folder / "config.yaml") as f:
-        architecture = yaml.safe_load(f)["architecture"]
-
-    model = ARCHITECTURES[architecture]()
+    model = big_cnn_bn_dropout_model()
     model.load_state_dict(torch.load(model_path, map_location="cpu", weights_only=True))
     model.eval()
 

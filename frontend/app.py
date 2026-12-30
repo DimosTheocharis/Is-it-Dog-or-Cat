@@ -28,7 +28,10 @@ if file is not None:
 
     if response.ok:
         st.image(file)
-        st.success(f"It's a {result['prediction']}! (confidence: {result['confidence']:.1%})")
+        if result["prediction"] == "Outlier":
+            st.warning("This doesn't look like a dog or a cat.")
+        else:
+            st.success(f"It's a {result['prediction']}! (confidence: {result['confidence']:.1%})")
     else:
         # The backend explains what is wrong with the image
         st.error(result["detail"])
