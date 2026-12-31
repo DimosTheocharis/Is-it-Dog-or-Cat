@@ -1,5 +1,7 @@
 # Is it a Dog or a Cat?
 
+![The app says that the uploaded photo is a dog](docs/app.png)
+
 A small web app that tells you if a photo shows a dog or a cat.
 
 Upload a photo and the app gives you the answer. If the photo shows something else, it tells you that too.
