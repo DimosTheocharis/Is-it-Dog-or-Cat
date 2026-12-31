@@ -20,7 +20,7 @@ EXAMPLES = {
     "Cat": "cat.jpg",
     "Dog": "dog1.jpeg",
     "Poster": "dog_poster.jpeg",
-    "Wild dog": "wild_dog.jpg",
+    "Wild": "wild_dog.jpg",
     "Horse": "horse.jpeg",
     "Tree": "tree.jpeg",
     "Hot dog": "hotdog.jpg",
@@ -37,7 +37,7 @@ st.write("No photo? Try one of these:")
 with st.container(horizontal=True):
     for name, file_name in EXAMPLES.items():
         path = DOCS_FOLDER / file_name
-        with st.container(width=85):
+        with st.container(width=77):
             st.image(ImageOps.fit(Image.open(path), (200, 200)))   # square, so that all the buttons are aligned
             # button() is True only right after the click
             if st.button(name, width="stretch"):
@@ -46,7 +46,8 @@ with st.container(horizontal=True):
 if image is not None:
     try:
         # The timeout is long, because the backend may need some time to start in the cloud
-        response = requests.post(f"{BACKEND_URL}/predict", files={"file": image}, timeout=60)
+        with st.spinner("Please wait, the server may need some seconds to wake up...", show_time=True):
+            response = requests.post(f"{BACKEND_URL}/predict", files={"file": image}, timeout=60)
         result = response.json()
     except requests.RequestException:
         st.error("The backend is not available. Please try again later.")
